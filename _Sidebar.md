@@ -1,0 +1,1 @@
+![Icono](https://cdn6.aptoide.com/imgs/3/d/5/3d57e02a0334649cc4bb9e618a9e1f9d_icon.png?w=240)
