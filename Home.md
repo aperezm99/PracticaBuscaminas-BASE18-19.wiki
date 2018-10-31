@@ -7,9 +7,9 @@
 ## CONTENIDOS DE LA WIKI DEL
 ## BUSCAMINAS:
 
-* 
-* 
-* 
+* [MANUAL DE USUARIO](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MANUAL-DE-INSTALACION)
+* [MANUAL DE INSTALACION](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MANUAL-DE-INSTALACION)
+* [MEJORAS PROPUESTAS](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MEJORAS-PROPUESTAS)
 * [PAGINA DEL AUTOR](https://github.com/aperezm99)
 
 
