@@ -1,1 +1,5 @@
 ![Icono](https://cdn6.aptoide.com/imgs/3/d/5/3d57e02a0334649cc4bb9e618a9e1f9d_icon.png?w=240)
+* [MANUAL DE USUARIO](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MANUAL-DE-INSTALACION)
+* [MANUAL DE INSTALACION](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MANUAL-DE-INSTALACION)
+* [MEJORAS PROPUESTAS](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/wiki/MEJORAS-PROPUESTAS)
+* [PAGINA DEL AUTOR](https://github.com/aperezm99)
