@@ -7,4 +7,9 @@
 ## CONTENIDOS DE LA WIKI DEL
 ## BUSCAMINAS:
 
+* 
+* 
+* 
+* [PAGINA DEL AUTOR](https://github.com/aperezm99)
+
 
