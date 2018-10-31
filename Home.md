@@ -4,4 +4,7 @@
 
 ![IMAGEN](https://github.com/aperezm99/PracticaBuscaminas-BASE18-19/blob/master/BuscaminasImagen.PNG?raw=true)
 
+## CONTENIDOS DE LA WIKI DEL
+## BUSCAMINAS:
+
 
